@@ -1,0 +1,73 @@
+* {
+  margin: 0;
+}
+body {
+  background-color: #fdf0d5;
+  text-align: center;
+}
+h1 {
+  color: #fdf0d5;
+  font-family: "pointer One", sans-serif;
+  background-color: #003049;
+  height: 5rem;
+  line-height: 5rem; /* trick to get vertically center text */
+  box-shadow: 0 5px 2px rgba(0, 0, 0, 0.3);
+}
+.choice {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+}
+.choices {
+  margin-top: 5rem;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+.choices button {
+  /* padding: 0; */
+  margin: 1rem; /* spacing between choices */
+  background: transparent;
+  border: 0;
+  line-height: 0; /* prevents extra button height */
+  display: inline-block;
+  cursor: pointer;
+  -webkit-appearance: none;
+  appearance: none;
+  outline: none;
+  box-shadow: 10px 15px 1px rgba(0, 0, 0, 0.1);
+  border-radius: 100px;
+}
+.choices img {
+  display: block; /* removes inline-gap inside button */
+  height: 15rem;
+  margin: 0; /* keep spacing on the button instead of the image */
+  transition: transform 0.2s;
+  padding: 0;
+  border-radius: 100px;
+}
+
+.choices button:hover img {
+  transform: scale(1.08);
+}
+.scoreBoard {
+  margin-top: 3rem;
+  font-family: "Pointer Cursive", cursive;
+  font-size: 1.5rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 4rem;
+}
+.result {
+  margin-top: 3rem;
+  font-family: "Pointer Cursive", cursive;
+  font-size: 2rem;
+  color: #fdf0d5;
+  background-color: #669bbc;
+  display: inline-block;
+  padding: 1rem 2rem;
+  border: #003049 2px solid;
+  border-radius: 10px;
+  cursor: default;
+}

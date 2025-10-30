@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scissor Paper Rock Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poiret+One&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <h1>Scissor Paper Rock</h1>
+    <div class="choices">
+      <button>
+        <div class="choice" id="scissor"><img src="images\3.png" /></div>
+      </button>
+      <button>
+        <div class="choice" id="paper"><img src="images\1.png" /></div>
+      </button>
+      <button>
+        <div class="choice" id="rock"><img src="images\2.png" /></div>
+      </button>
+    </div>
+
+    <div class="scoreBoard">
+      <div class="user-score">
+        <p>User</p>
+        <span id="user-score">0</span>
+      </div>
+      <div class="comp-score">
+        <p>Comp</p>
+        <span id="comp-score">0</span>
+      </div>
+    </div>
+
+    <div class="result">
+      <p id="msgTxt">Make your move</p>
+    </div>
+    <script src="app.js"></script>
+  </body>
+</html>
